@@ -1,0 +1,22 @@
+[Unit]
+Description=BookStack Wiki Hub
+After=network.target
+
+[Service]
+Type=simple
+User=bookstack-sso
+Group=bookstack-sso
+ExecStart=/usr/local/bookstack-sso/bin/bookstack-sso
+Environment=DATA_DIR=/usr/local/bookstack-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/bookstack-sso/data /usr/local/bookstack-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
