@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/bookstack-sso/bin/gateway_server.py --app bookstack-sso --adapter bookstack
