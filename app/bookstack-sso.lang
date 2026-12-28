@@ -1,0 +1,181 @@
+[zh-cn]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: BookStack 的 TOS 认证网关、访问审计与 webhook 事件入口；把页面/章节/书籍/书架/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: BookStack 的 TOS 认证网关、访问审计与 webhook 事件入口；把页面/章节/书籍/书架/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: BookStack 的 TOS 认证网关、访问审计与 webhook 事件入口；把页面/章节/书籍/书架/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: BookStack 的 TOS 认证网关、访问审计与 webhook 事件入口；把页面/章节/书籍/书架/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "BookStack Wiki Hub"
+auth = "Awa"
+descript = "BookStack Wiki Hub: TOS-authenticated gateway, access audit and webhook event bridge for BookStack. Normalizes page, chapter, book, bookshelf, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/bookstack-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
